@@ -1,1 +1,1 @@
-# naturalezaytecnologia
+# naturaleza y tecnologia
